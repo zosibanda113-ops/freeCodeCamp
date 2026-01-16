@@ -35,7 +35,7 @@
     "@vitest/ui": "^3.2.4",
     "bson": "^7.0.0",
     "eslint": "^9.39.1",
-    "glob": "^8.1.0",
+    "glob": "^9.0.0",
     "gray-matter": "4.0.3",
     "inquirer": "8.2.6",
     "prettier": "3.2.5",
